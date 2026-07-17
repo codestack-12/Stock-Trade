@@ -1,0 +1,20 @@
+.nav-link{
+    margin-left: 40px;
+    text-decoration: none;
+}
+
+#SupportHero{
+    background-color:rgb(246, 240, 252);
+}
+
+#SupportWrapper{
+  display: flex;
+  justify-content: space-between;
+  margin: 0 150px;
+}
+
+#Getme{
+    display: flex;
+  justify-content: space-between;
+     margin: 0 150px;
+}
